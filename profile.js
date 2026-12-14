@@ -27,7 +27,7 @@ window.PROFILE = {
     {
       "name": "FINAL Choose Your Own Adventure Application",
       "lane": "Coding",
-      "summary": "Group capstone (with Adepoju and Awoye): a security governance program for a case-study company, covering the problem statement, scope, vision and mission, and current state.",
+      "summary": "StoryAdventure.java is a Java console game that asks five questions, weaves the answers into a story with two decisions that branch the plot, and ends with one of three endings, all wrapped in a play-again loop.",
       "files": [
         {
           "label": "Final Code",
