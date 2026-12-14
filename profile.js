@@ -9,14 +9,14 @@ window.PROFILE = {
     "soft": "#F2F3F5",
     "accent": "#DDDE34"
   },
-  "name": "Tony Evans",
-  "title": "Cybersecurity Instructor | GRC | Security Awareness | CRISC",
-  "location": "Lithonia, GA",
-  "tagline": "I teach and mentor the next generation of cybersecurity professionals while managing Governance, Risk, and Compliance (GRC) initiatives, including security awareness programs, Data Loss Prevention (DLP) monitoring, and third-party vendor risk assessments.",
+  "name": "Jakia Simpson",
+  "title": "Information Technology | Software Engineer |",
+  "location": "Atlanta, GA",
+  "tagline": "I design and develop software solutions that integrate technology, data, and systems architecture to solve complex operational challenges.",
   "links": {
-    "email": "tonyaevansjr@gmail.com",
+    "email": "jakiasimpson@gmail.com",
     "github": "",
-    "linkedin": "https://www.linkedin.com/in/tonyaevansjr/"
+    "linkedin": "https://www.linkedin.com/in/jakiasimpson/"
   },
   "aboutHeadline": "",
   "about": [
@@ -25,13 +25,13 @@ window.PROFILE = {
   ],
   "projects": [
     {
-      "name": "Governance Program Design",
-      "lane": "Govern",
+      "name": "FINAL Choose Your Own Adventure Application",
+      "lane": "Coding",
       "summary": "Group capstone (with Adepoju and Awoye): a security governance program for a case-study company, covering the problem statement, scope, vision and mission, and current state.",
       "files": [
         {
-          "label": "Final paper",
-          "url": "https://drive.google.com/file/d/1im3WNLGuKB_MUP2s6ZgdNo-ScmYR2xwz/view?usp=sharing"
+          "label": "Final Code",
+          "url": "https://drive.google.com/file/d/16hl9yH5t15Oee53Fox79WSKrWqpcmjio/view?usp=sharing"
         }
       ]
     },
